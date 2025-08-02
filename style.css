@@ -1,0 +1,160 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+header {
+    background-color: rgb(6, 6, 32);
+    color: white;
+    padding: 20px;
+    background-color: rgb(22, 22, 49);
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    text-transform: uppercase;
+}
+
+a:hover {
+    border: 0.75px solid white;
+    border-radius: 7px;
+    padding:5px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.search-container {
+    border: none;
+    margin: none;
+    float: right;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+
+.search-container:hover {
+    border: 0.75px solid white;
+    border-radius: 15px;
+}
+
+body {
+    background-color: rgb(6, 6, 32);
+    color: white;
+}
+
+#form #query {
+    text-decoration: none;
+    all: unset;
+    background-color: rgb(26, 26, 69);
+    border-radius: 15px;
+    height:10px ;
+    justify-content: center;
+    padding: 10px;
+}
+
+.img {
+    height: 200px;
+    border-radius: 10px;
+    transition: 0.5s;
+}
+
+
+.box {
+    padding: 20px;
+}
+
+.colm {
+    background-color: rgb(49, 49, 82);
+    height : 310px;
+    width:180px;
+    padding: 15px;
+    border-radius: 15px;
+    text-align: center;
+    margin: 10px;
+    box-shadow: 0 4px 8px rgba(210, 215, 220, 0.2), 0 6px 20px rgba(201, 105, 105, 0.19);
+    transition: 0.5s;
+    float: left;
+    cursor: pointer;
+    overflow: hidden;
+    justify-content: space-evenly;
+
+}
+
+.colm:hover img {
+    transform : scale(1.1);
+    transition: 0.9s;
+    border-radius: 10px;
+}
+
+.colm:hover {
+    border: 0.5px solid #f1f1f1;
+    background-color: rgb(49, 49, 82);
+}
+
+h3 {
+    color: white;
+    text-align: center;
+    margin-top: 5px;
+}
+
+h4 {
+    color: white;
+    text-align: center;
+    margin-top: 5px;
+}
+
+.btn {
+    background-color: rgb(6, 6, 32);
+    color: white;
+    border: none;
+    padding: 5px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 15px;
+    width: 100px;
+}
+
+.show {
+    background-color: rgb(6, 6, 32);
+    color: white;
+    border: none;
+    padding: 5px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 15px;
+    width: 100px;
+}
+
+#tooltip {
+    display: none;  
+    padding: 10px;
+    border-radius: 5px;
+    margin-left: 0px;
+    width : 150px;
+    height: 90px;
+}
+
+#tooltip.show {  
+    opacity: 1;
+    background: rgb(4, 4, 46);
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
